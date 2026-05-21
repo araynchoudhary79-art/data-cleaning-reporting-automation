@@ -1,0 +1,52 @@
+Order_ID,Customer_Name,Customer_Email,Region,Product_Category,Product_Name,Quantity,Unit_Price,Total_Amount,Order_Date,Salesperson,Status
+1001,Alice Johnson,alice.johnson@email.com,North,Electronics,Laptop Pro 15,2,75000,150000,2024-01-05,Raj Sharma,Completed
+1002,bob smith,BOB.SMITH@EMAIL.COM,South,Clothing,Men's Jacket,1,3500,3500,2024-01-07,Priya Mehta,Completed
+1003,Charlie Brown,charlie.brown@email.com,East,Electronics,Wireless Earbuds,3,2500,,2024-01-10,Ankit Verma,Completed
+1004,Diana Prince,diana.prince@email.com,West,Home & Kitchen,Mixer Grinder,1,4200,4200,2024-01-12,Raj Sharma,Completed
+1002,bob smith,BOB.SMITH@EMAIL.COM,South,Clothing,Men's Jacket,1,3500,3500,2024-01-07,Priya Mehta,Completed
+1005,Ethan Hunt,ethan.hunt@email.com,North,Electronics,Smartphone X,2,45000,90000,2024-01-15,Ankit Verma,Completed
+1006,,sunita.rao@email.com,South,Beauty,Skincare Kit,3,1800,5400,2024-01-18,Priya Mehta,Completed
+1007,George Miller,george.miller@email.com,East,Electronics,Tablet 10,1,28000,28000,01/20/2024,Raj Sharma,Pending
+1008,Hannah White,hannah.white@email.com,West,Clothing,Women's Saree,2,5500,11000,2024-01-22,Sunita Kapoor,Completed
+1009,Ivan Torres,ivan.torres@email.com,North,Home & Kitchen,Air Purifier,1,12000,12000,2024-01-25,Ankit Verma,Completed
+1010,Jane Doe,jane.doe@email.com,South,Electronics,Smart Watch,3,15000,45000,2024-01-28,Priya Mehta,Completed
+1011,Kevin Hart,kevin@,East,Beauty,Perfume Set,2,2200,4400,2024-02-01,Raj Sharma,Cancelled
+1012,Laura Palmer,laura.palmer@email.com,West,Electronics,Laptop Pro 15,1,75000,75000,2024-02-03,Sunita Kapoor,Completed
+1013,Mike Johnson,mike.johnson@email.com,North,Clothing,Kids Dress,5,800,4000,2024-02-05,Ankit Verma,Completed
+1014,Nancy Drew,nancy.drew@email.com,South,Home & Kitchen,Coffee Maker,1,6500,6500,2024-02-08,Priya Mehta,Completed
+1015,Oscar Wilde,oscar.wilde@email.com,East,Electronics,Wireless Earbuds,2,2500,5000,2024-02-10,Raj Sharma,Completed
+1016,Pam Beesly,pam.beesly@email.com,West,Beauty,Lipstick Set,4,600,2400,2024-02-12,Sunita Kapoor,Completed
+1017,Quinn Adams,quinn.adams@email.com,North,Electronics,Smartphone X,1,45000,45000,2024-02-15,Ankit Verma,Completed
+1018,Rachel Green,rachel.green@email.com,South,Clothing,Men's Jacket,N/A,3500,N/A,2024-02-18,Priya Mehta,Pending
+1019,Sam Wilson,sam.wilson@email.com,East,Home & Kitchen,Mixer Grinder,2,4200,8400,2024-02-20,Raj Sharma,Completed
+1020,Tina Turner,tina.turner@email.com,West,Electronics,Smart Watch,1,15000,15000,2024-02-22,Sunita Kapoor,Completed
+1021,Uma Thurman,uma.thurman@email.com,North,Beauty,Skincare Kit,2,1800,3600,2024-02-25,Ankit Verma,Completed
+1022,Victor Reyes,victor.reyes@email.com,south,Electronics,Tablet 10,3,28000,84000,2024-02-28,Priya Mehta,Completed
+1023,Wendy Clark,wendy.clark@email.com,East,Clothing,Women's Saree,1,5500,5500,2024-03-01,Raj Sharma,Completed
+1024,Xavier Nolan,xavier.nolan@email.com,West,Electronics,Laptop Pro 15,2,75000,999999,2024-03-03,Sunita Kapoor,Completed
+1025,Yara Greyjoy,yara.greyjoy@email.com,North,Home & Kitchen,Air Purifier,3,12000,36000,2024-03-05,Ankit Verma,Completed
+1026,Zoe Bell,zoe.bell@email.com,South,Beauty,Perfume Set,2,2200,4400,2024-03-08,Priya Mehta,Completed
+1027,Alice Johnson,alice.johnson@email.com,North,Electronics,Wireless Earbuds,1,2500,2500,2024-03-10,Raj Sharma,Completed
+1028,Bob Smith,bob.smith2@email.com,South,Clothing,Kids Dress,3,800,2400,2024-03-12,Priya Mehta,Completed
+1029,Carol King,carol.king@email.com,East,Electronics,Smartphone X,2,45000,90000,2024-03-15,Raj Sharma,Completed
+1030,David Bowie,david.bowie@email.com,West,Home & Kitchen,Coffee Maker,2,6500,13000,2024-03-18,Sunita Kapoor,Completed
+1031,Eve Online,eve.online@email.com,North,Beauty,Lipstick Set,5,600,3000,2024-03-20,Ankit Verma,Completed
+1032,Frank Castle,frank.castle@email.com,South,Electronics,Smart Watch,2,15000,30000,2024-03-22,Priya Mehta,Completed
+1033,Grace Kelly,grace.kelly@email.com,East,Clothing,Men's Jacket,1,3500,3500,2024-03-25,Raj Sharma,Completed
+1034,Harry Potter,harry.potter@email.com,West,Electronics,Tablet 10,3,28000,84000,2024-03-28,Sunita Kapoor,Completed
+1035,Iris West,iris.west@email.com,North,Home & Kitchen,Mixer Grinder,1,4200,4200,2024-04-01,Ankit Verma,Completed
+1036,Jack Sparrow,jack.sparrow@email.com,South,Electronics,Laptop Pro 15,1,75000,75000,2024-04-03,Priya Mehta,Completed
+1037,Kate Bishop,kate.bishop@email.com,East,Beauty,Skincare Kit,4,1800,7200,2024-04-05,Raj Sharma,Completed
+1038,Liam Neeson,liam.neeson@email.com,West,Clothing,Women's Saree,2,5500,11000,2024-04-08,Sunita Kapoor,Completed
+1039,Mia Khalifa,mia.k@email.com,North,Electronics,Wireless Earbuds,3,2500,7500,2024-04-10,Ankit Verma,Completed
+1040,Noah Fence,noah.fence@email.com,South,Home & Kitchen,Air Purifier,1,12000,12000,2024-04-12,Priya Mehta,Completed
+1041,Olivia Wilde,olivia.wilde@email.com,East,Electronics,Smartphone X,2,45000,90000,2024-04-15,Raj Sharma,Completed
+1042,Peter Parker,peter.parker@email.com,West,Beauty,Perfume Set,3,2200,6600,2024-04-18,Sunita Kapoor,Completed
+1043,Quinn Hughes,quinn.hughes@email.com,North,Clothing,Kids Dress,2,800,1600,2024-04-20,Ankit Verma,Completed
+1044,Rosa Parks,rosa.parks@email.com,south,Electronics,Smart Watch,1,15000,15000,2024-04-22,Priya Mehta,Completed
+1045,Steve Rogers,steve.rogers@email.com,East,Home & Kitchen,Coffee Maker,3,6500,19500,2024-04-25,Raj Sharma,Completed
+1046,Tony Stark,tony.stark@email.com,West,Electronics,Laptop Pro 15,2,75000,150000,2024-04-28,Sunita Kapoor,Completed
+1047,Uma Patel,uma.patel@email.com,North,Beauty,Lipstick Set,3,600,1800,2024-05-01,Ankit Verma,Completed
+1048,Vera Wang,vera.wang@email.com,South,Clothing,Men's Jacket,2,3500,7000,2024-05-03,Priya Mehta,Completed
+1049,Will Smith,will.smith@email.com,East,Electronics,Tablet 10,1,28000,28000,2024-05-05,Raj Sharma,Pending
+1050,Xena Warrior,xena.warrior@email.com,West,Home & Kitchen,Mixer Grinder,2,4200,8400,2024-05-08,Sunita Kapoor,Completed
